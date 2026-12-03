@@ -1,6 +1,6 @@
 NaijaWatch — Intelligence System
 ================================
-Visit at https://naijawatch-frontend.onrender.com
+Visit at https://naijawatch.jessemokolo.me
 
 NaijaWatch converts security-focused news articles into structured event intelligence for visualization and travel risk summaries across Nigeria.
 
